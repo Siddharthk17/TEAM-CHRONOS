@@ -1,0 +1,5 @@
+{
+  "name": "RedSentry AI",
+  "description": "Automated Adversarial Red-Teaming & Reliability Synthesis Framework. A comprehensive diagnostic tool for LLM security and reliability testing.",
+  "requestFramePermissions": []
+}
